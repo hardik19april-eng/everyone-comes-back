@@ -1,0 +1,26 @@
+:root{--bg:#283a7a;--card:#fdfdfb;--ink:#172047;--marigold:#f5a300;--stamp:#b3261e;--leaf:#23704a}
+*{box-sizing:border-box}
+body{margin:0;padding:16px;background:var(--bg);color:var(--card);font:18px/1.55 Hind,system-ui,sans-serif}
+header,main,footer{max-width:760px;margin:auto}
+h1,h2{font-family:'Yatra One',serif;font-weight:400;line-height:1.2;margin:.2em 0}
+h1{font-size:clamp(2.2rem,8vw,4rem);color:var(--marigold)}
+#tabs{display:flex;gap:4px}
+#tabs span{flex:1;height:10px;background:#ffffff40}
+#tabs span.on{background:var(--marigold)}
+main{background:var(--card);color:var(--ink);padding:22px;margin-top:12px;border-top:12px solid var(--marigold)}
+button{font:700 1rem Hind,sans-serif;background:var(--card);color:var(--ink);border:2px solid var(--ink);border-radius:6px;padding:9px 16px;margin:0 8px 8px 0;cursor:pointer}
+button:hover{background:#ffe7ad}
+button:focus-visible,input:focus-visible{outline:3px solid var(--stamp);outline-offset:2px}
+button.right{background:var(--leaf);color:#fff}
+button.wrong{background:var(--stamp);color:#fff}
+#nav button{background:var(--marigold)}
+label{display:block;font-weight:700;margin:12px 0}
+input{width:100%;height:30px;accent-color:var(--stamp)}
+.big{font:clamp(2rem,9vw,3.6rem) 'Yatra One',serif;color:var(--stamp);margin:8px 0}
+.crowd{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:460px}
+.crowd button{margin:0;font-size:1.7rem;padding:4px}
+.meter{font-weight:700;margin:10px 0}
+.meter i{display:block;height:24px;background:var(--leaf);max-width:100%;transition:width .2s}
+.meter.over i{background:var(--stamp)}
+#out{font-weight:700;white-space:pre-line}
+footer{padding-top:14px;font-weight:700}
